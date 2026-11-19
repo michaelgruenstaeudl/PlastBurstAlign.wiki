@@ -1,0 +1,4 @@
+- [Installation](Installation)
+- [Command-line parameters](Command%E2%80%90line-parameters)
+- [Using PlastBurstAlign directly in Python](Using-PlastBurstAlign-directly-in-Python)
+- [Benchmarking](Benchmarking)
