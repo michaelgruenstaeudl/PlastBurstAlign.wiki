@@ -18,6 +18,8 @@ cd PlastBurstAlign
 python -m pip install .
 ```
 
+Install at least one supported external alignment tool (MAFFT, MUSCLE, or Clustal Omega) separately. Make its executable available on `PATH`, or provide its path with `--alignmenttoolpath`.
+
 ### Conda environment (recommended)
 
 The Conda environment installs the Python dependencies and all three supported alignment tools. Install PlastBurstAlign from the cloned repository after activating the environment:
