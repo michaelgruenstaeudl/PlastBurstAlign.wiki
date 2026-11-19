@@ -1,4 +1,4 @@
-`PlastBurstAlign` extracts and aligns coding sequences, introns, intergenic spacers, and annotated tRNAs and rRNAs from plastid genome GenBank files. This Wiki provides installation, usage, benchmarking, and Python API guidance.
+The software tool `PlastBurstAlign` extracts and aligns coding sequences, introns, intergenic spacers, and annotated tRNAs and rRNAs from plastid genome GenBank files. This Wiki provides guidance on its installation, usage, benchmarking, and use with a Python API.
 
 ## Documentation
 
