@@ -1,8 +1,8 @@
-### Installation
+### Prerequisites
 
 PlastBurstAlign requires Python 3.11 or later.
 
-#### Install from PyPI
+### Install from PyPI
 
 ```bash
 python -m pip install plastburstalign
@@ -10,7 +10,7 @@ python -m pip install plastburstalign
 
 Install at least one supported external alignment tool (MAFFT, MUSCLE, or Clustal Omega) separately. Make its executable available on `PATH`, or provide its path with `--alignmenttoolpath`.
 
-#### Install from a local checkout
+### Install from a local checkout
 
 ```bash
 git clone https://github.com/michaelgruenstaeudl/PlastBurstAlign.git
@@ -18,7 +18,7 @@ cd PlastBurstAlign
 python -m pip install .
 ```
 
-#### Conda environment (recommended)
+### Conda environment (recommended)
 
 The Conda environment installs the Python dependencies and all three supported alignment tools. Install PlastBurstAlign from the cloned repository after activating the environment:
 
@@ -30,7 +30,7 @@ conda activate plastburstalign
 python -m pip install .
 ```
 
-#### Install the alignment tools manually on Debian
+### Install the alignment tools manually on Debian
 
 ```bash
 sudo apt install mafft muscle clustalo
