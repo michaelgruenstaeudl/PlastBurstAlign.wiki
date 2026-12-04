@@ -5,7 +5,7 @@ PlastBurstAlign requires Python 3.11 or later.
 ### Install from PyPI
 
 ```bash
-python -m pip install plastburstalign
+python -m pip install plastburstalign==1.5
 ```
 
 Install at least one supported external alignment tool (MAFFT, MUSCLE, or Clustal Omega) separately. Make its executable available on `PATH`, or provide its path with `--alignmenttoolpath`.
